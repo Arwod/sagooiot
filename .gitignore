@@ -18,6 +18,11 @@ main
 output/
 manifest/output/
 manifest/config/config.yaml
+manifest/docker-compose/*/data/*
+manifest/docker-compose/*/log/*
+manifest/docker-compose/*/*/data/*
+manifest/docker-compose/*/*/log/*
+
 temp/
 resource/log/
 resource/public/*

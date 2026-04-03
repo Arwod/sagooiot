@@ -79,7 +79,7 @@ database:
     stdout: false
     ctxKeys: [ "RequestId" ]
   default:
-    link: "mysql:root:DbyTYGu3s4WuAF4TTq7@tcp(127.0.0.1:3307)/sagooiot-community?loc=Local&parseTime=true"
+    link: "mysql:root:DbyTYGu3s4WuAF4TTq7@tcp(127.0.0.1:3306)/sagoo_iot_open?loc=Local&parseTime=true"
     debug: true #开启调试模式
     charset: "utf8mb4" #数据库编码(如: utf8/gbk/gb2312)，一般设置为utf8
     dryRun: false #ORM空跑(只读不写)
@@ -100,7 +100,7 @@ mqtt:
 
 # 时序数据库配置
 tsd:
-  database: "Influxdb" #可选择 TdEngine、Influxdb
+  database: "TdEngine" #可选择 TdEngine、Influxdb
   tdengine:
     #  type: "taosRestful" #http连接方式，端口是6041
     #  dsn: "root:taosdata@http(127.0.0.1:6041)/"
@@ -128,7 +128,7 @@ redis:
   default:
     address: 127.0.0.1:6379
     db: 0
-    pass:
+    pass: "FDXLK3LdGYYk9mut"
     minIdle: 50 #最小空闲连接数
     maxIdle: 20 #允许闲置的最大连接数
     maxActive: 16 #最大活跃连接数
@@ -144,5 +144,5 @@ queue:
   redis:
     address: "127.0.0.1:6379"                         # redis服务地址，默认为127.0.0.1:6379
     db: 0                                            # 指定redis库
-    pass: ""                                          # redis密码
+    pass: "FDXLK3LdGYYk9mut"                                          # redis密码
     timeout: 60

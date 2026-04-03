@@ -40,7 +40,7 @@ services:
       - 8883:8883
       - 18083:18083
   mysql:
-    image: mysql:8.0.25
+    image: mysql:8.0.45
     container_name: mysql-server
     restart: always
     environment:
